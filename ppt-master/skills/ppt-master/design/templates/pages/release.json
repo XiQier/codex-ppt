@@ -1,0 +1,17 @@
+{
+  "dependencies": [
+    {"path": "analysis/design/02/handoff.md", "sha256": ""},
+    {"path": "analysis/design/03/handoff.md", "sha256": ""},
+    {"path": "analysis/design/04/handoff.md", "sha256": ""}
+  ],
+  "risks": [],
+  "composition_basis": {"content": "", "observation": "", "decision": ""},
+  "checks": {
+    "content": "",
+    "composition": "",
+    "typography_color": "",
+    "asset_fit": ""
+  },
+  "assets": [],
+  "image_free_reason": ""
+}

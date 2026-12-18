@@ -1,0 +1,29 @@
+{
+  "project_id": "example-project",
+  "task_id": "example-review-01",
+  "requested_action": "review",
+  "brief": {
+    "theme": "Enterprise technology results report",
+    "audience": "Management",
+    "purpose": "Understand technical results and risks accurately",
+    "display_context": "Meeting projection"
+  },
+  "constraints": {
+    "required_content": [],
+    "brand_guidelines": "Not yet provided",
+    "page_count": null,
+    "format": "pptx",
+    "tools_available": []
+  },
+  "references": [],
+  "content": {
+    "facts": [],
+    "narrative": []
+  },
+  "assets": [],
+  "slide_ids": [
+    "slide-02"
+  ],
+  "upstream_outputs": [],
+  "render_refs": []
+}

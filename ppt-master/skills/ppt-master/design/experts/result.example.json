@@ -1,0 +1,46 @@
+{
+  "agent_id": "commercial-photographer",
+  "task_id": "example-review-01",
+  "status": "needs_input",
+  "scope": {
+    "slide_ids": [
+      "slide-02"
+    ],
+    "excluded": [
+      "Other slides"
+    ]
+  },
+  "findings": [
+    {
+      "observation_type": "observed",
+      "statement": "No actual slide renders or image assets were received.",
+      "evidence": "render_refs and assets are empty",
+      "impact": "Photographic quality and the fit between images and text cannot be assessed."
+    }
+  ],
+  "decisions": [],
+  "deliverables": [],
+  "handoffs": [
+    {
+      "target_agent": "digital-production",
+      "task": "Provide actual current slide renders and asset versions",
+      "dependencies": [],
+      "constraints": [
+        "Preserve existing slide content"
+      ],
+      "acceptance": "Renders are accessible and match the corresponding slide version."
+    }
+  ],
+  "risks": [
+    "Visual quality cannot currently be assessed"
+  ],
+  "open_questions": [],
+  "acceptance_checks": [
+    {
+      "item": "Photographic composition and effective image clarity",
+      "status": "not_checked",
+      "evidence": "Assets have not yet been received"
+    }
+  ],
+  "issues": []
+}

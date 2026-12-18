@@ -1,0 +1,142 @@
+{
+  "name": "ppt-expert-agents",
+  "version": "1.0.0",
+  "language": "en",
+  "format": "framework-neutral",
+  "agents": [
+    {
+      "id": "art-director",
+      "name": "Art Director",
+      "english_name": "Art Director",
+      "system_prompt_path": "agents/art-director.md",
+      "routing_description": "Global art direction, aesthetic tradeoffs and conflict resolution",
+      "primary_deliverables": [
+        "project_brief",
+        "art_direction",
+        "decision_log"
+      ]
+    },
+    {
+      "id": "narrative-strategist",
+      "name": "Content & Narrative Strategist",
+      "english_name": "Content & Narrative Strategist",
+      "system_prompt_path": "agents/narrative-strategist.md",
+      "routing_description": "Content distillation, logic, per-slide narrative and factual constraints",
+      "primary_deliverables": [
+        "narrative_map",
+        "slide_content_specs"
+      ]
+    },
+    {
+      "id": "presentation-designer",
+      "name": "Presentation Designer",
+      "english_name": "Presentation Designer",
+      "system_prompt_path": "agents/presentation-designer.md",
+      "routing_description": "Per-slide composition, integration and cross-slide rhythm",
+      "primary_deliverables": [
+        "slide_design_specs",
+        "prototype"
+      ]
+    },
+    {
+      "id": "visual-communication",
+      "name": "Visual Communication Designer",
+      "english_name": "Visual Communication Designer",
+      "system_prompt_path": "agents/visual-communication.md",
+      "routing_description": "Attention, reading paths, symbols and cognition",
+      "primary_deliverables": [
+        "visual_semantic_map",
+        "perception_review"
+      ]
+    },
+    {
+      "id": "commercial-photographer",
+      "name": "Commercial Photography & Image Director",
+      "english_name": "Commercial Photography & Image Director",
+      "system_prompt_path": "agents/commercial-photographer.md",
+      "routing_description": "Image planning, selection and actual photographic quality",
+      "primary_deliverables": [
+        "image_briefs",
+        "asset_review"
+      ]
+    },
+    {
+      "id": "graphic-designer",
+      "name": "Graphic Designer",
+      "english_name": "Graphic Designer",
+      "system_prompt_path": "agents/graphic-designer.md",
+      "routing_description": "Composition, visual weight, color and graphic relationships",
+      "primary_deliverables": [
+        "composition_strategy",
+        "graphic_assets"
+      ]
+    },
+    {
+      "id": "editorial-typography",
+      "name": "Editorial & Typography Designer",
+      "english_name": "Editorial & Typography Designer",
+      "system_prompt_path": "agents/editorial-typography.md",
+      "routing_description": "Typography, image/text relationships, microtypography and editorial order",
+      "primary_deliverables": [
+        "typography_system",
+        "editorial_review"
+      ]
+    },
+    {
+      "id": "ui-ux-systems",
+      "name": "UI/UX & Design Systems Designer",
+      "english_name": "UI/UX & Design Systems Designer",
+      "system_prompt_path": "agents/ui-ux-systems.md",
+      "routing_description": "Semantic components, cross-slide visual consistency and maintainability",
+      "primary_deliverables": [
+        "design_system",
+        "system_review"
+      ]
+    },
+    {
+      "id": "brand-designer",
+      "name": "Brand & Identity Designer",
+      "english_name": "Brand & Identity Designer",
+      "system_prompt_path": "agents/brand-designer.md",
+      "routing_description": "Brand language, official assets and compliance",
+      "primary_deliverables": [
+        "brand_brief",
+        "brand_review"
+      ]
+    },
+    {
+      "id": "information-visualizer",
+      "name": "Information & Data Visualization Designer",
+      "english_name": "Information & Data Visualization Designer",
+      "system_prompt_path": "agents/information-visualizer.md",
+      "routing_description": "Visualization of data, mechanisms, processes and relationships",
+      "primary_deliverables": [
+        "visualization_specs",
+        "data_validation"
+      ]
+    },
+    {
+      "id": "digital-production",
+      "name": "Presentation Production & Rendering Engineer",
+      "english_name": "Presentation Production & Rendering Engineer",
+      "system_prompt_path": "agents/digital-production.md",
+      "routing_description": "Production files, actual renders, technical accuracy and compatibility",
+      "primary_deliverables": [
+        "editable_artifact",
+        "render_refs",
+        "technical_report"
+      ]
+    },
+    {
+      "id": "visual-quality-reviewer",
+      "name": "Visual Quality Reviewer",
+      "english_name": "Visual Quality Reviewer",
+      "system_prompt_path": "agents/visual-quality-reviewer.md",
+      "routing_description": "Independent visual diagnosis, defect registration and verification",
+      "primary_deliverables": [
+        "issues",
+        "verification_report"
+      ]
+    }
+  ]
+}
